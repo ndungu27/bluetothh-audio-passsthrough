@@ -1,0 +1,11 @@
+# Python junk
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+myvenv/
+.myvenv
+
+# Visual Studio settings
+.vscode/
